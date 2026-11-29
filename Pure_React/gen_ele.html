@@ -4,34 +4,21 @@
 <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
 <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
 
-<script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
-
   </head>
 
   <body> 
-        <h1> This is h1 element created through html</h1>
+    <div id="d1"></div>
+        
 
 
   </body> 
 
-  <script type ="text/babel"> 
-           var newh1 = document.createElement("h1")
-           newh1.innerHTML = "this is another h1 element created through dom "
-           document.body.appendChild(newh1)
-           console.dir(newh1)
-
-   
+  <script> 
           
-           var g = React.createElement("h3",{},"welcome to react")
-           ReactDOM.render(g,document.body)
-           
-
-           var f = React.createElement("h1",{},"this is react h1")
-           ReactDOM.render(f,document.body) 
-
-           var t = <h1> jsx mahesh </h1>
-           console.log("t=",t)
-           ReactDOM.render(t,document.body)
-
+       var h1 = React.createElement("h1",{},"this is h1 element created in react")
+   
+      ReactDOM.render(h1,document.getElementById("d1")) 
+      console.dir(h1)
+         
   </script>
 </html>

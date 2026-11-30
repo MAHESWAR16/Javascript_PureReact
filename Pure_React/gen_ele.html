@@ -4,6 +4,9 @@
 <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
 <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
 
+
+<script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
   </head>
 
   <body> 
@@ -13,12 +16,17 @@
 
   </body> 
 
-  <script> 
+  <script type="text/babel"> 
           
-       var h1 = React.createElement("h1",{},"this is h1 element created in react")
+       var h1 = React.createElement("h1",{style:{color:"red"}},"this is h1 element created in react")
    
       ReactDOM.render(h1,document.getElementById("d1")) 
-      console.dir(h1)
+      console.dir(h1) 
+
+
+      var b = <h1 style={{color:'red0'}} > {"welcome to jsx".toUpperCase() }</h1> 
+       
+      ReactDOM.render(b,document.getElementById("d1"))
          
   </script>
 </html>

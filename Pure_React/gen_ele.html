@@ -1,48 +1,32 @@
 <html> 
-    <head> 
-      <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+  <head> 
+
+<script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
 <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+
+
 <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
 
-       <style> 
-              .abc{
-                background-color: rgb(13, 164, 156);
-              }
+  </head>
 
-       </style>
-
-
-        <body> 
-
-             <h1 style="color: brown;" class="abc">Srikanth</h1> 
-
-             <div id="root"> </div>
-
-             <div id="main"> </div>
-
-        </body>
-        <script type="text/babel"> 
-           var newh1 = document.createElement("h1")
-           newh1.innerHTML ="mOHAN"
-           newh1.classList.add("abc")
-           
-           document.body.appendChild(newh1) 
+  <body> 
+    <div id="d1"></div>
+        
 
 
-           
+  </body> 
 
-           var rh1 = React.createElement("h1",{style:{
-            color:"red"
-           },
-           class:"abc"
-        },"mahesh") 
-           ReactDOM.render(rh1,document.getElementById("root"))  
+  <script type="text/babel"> 
+          
+       var h1 = React.createElement("h1",{style:{color:"red"}},"this is h1 element created in react")
+   
+      ReactDOM.render(h1,document.getElementById("d1")) 
+      console.dir(h1) 
 
 
-          var jh1 = <h1 style={{color:"red",border:"2px solid"}} class="abc">Divya</h1>
-          ReactDom.render(jh1,document.getElementById("main"))
-
-        </script>
-
-    </head>
+      var b = <h1 style={{color:'red0'}} > {"welcome to jsx".toUpperCase() }</h1> 
+       
+      ReactDOM.render(b,document.getElementById("d1"))
+         
+  </script>
 </html>

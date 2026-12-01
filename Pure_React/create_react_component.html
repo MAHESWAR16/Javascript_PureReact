@@ -1,0 +1,55 @@
+<html> 
+    <head> 
+
+
+          <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+
+        <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+    </head>
+    <body> 
+        <div id="d1"> </div>  
+
+        <div id="d2"> </div>
+
+       <div id = "d3"> </div>
+
+        
+
+
+
+        <script type ="text/babel">
+
+        var z = <h1> This is h1 </h1> 
+        console.log("z=",z)
+        ReactDOM.render(z,document.getElementById("d1"))  
+
+
+         class K extends React.Component 
+        {
+             render()
+             {
+                return(
+                     <q > Hrllo </q>   
+                )
+                            
+                
+             }
+        } 
+
+        console.dir(K)
+
+
+           ReactDOM.render(<K></K>,document.getElementById("d3"))
+
+
+
+        var g = <i> this is i element <K></K></i> 
+        ReactDOM.render(g,document.getElementById("d2"))
+
+       
+
+
+        </script>
+    </body>
+</html>

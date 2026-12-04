@@ -1,194 +1,33 @@
 <html> 
     <head> 
-      <style> 
-        .ff 
-        {
-          border: 2px solid;
-          width: 300px ;
-          height: 400px;
-          display:inline-block ;
-          margin: 1px; 
-          border-radius: 12px;
 
-        }  
 
-  
-         
-  
-      </style>
+         <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+<script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
 
+        <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
     </head>
-    <body> 
 
-        
-     
-        <script> 
-
-     
-  
-       var products = [
-
-        {
-
-            "id": 1,
-
-            "title": "iPhone 9",
-
-            "description": "An apple mobile which is nothing like apple",
-
-            "price": 549,
-
-            "discountPercentage": 12.96,
-
-            "rating": 4.69,
-
-            "stock": 94,
-
-            "brand": "Apple",
-
-            "category": "smartphones",
-
-            "thumbnail": "products/1/thumbnail.jpg"
-
-        },
-
-        {
-
-            "id": 2,
-
-            "title": "iPhone X",
-
-            "description": "6.5-inch Super Retina HD display with OLED",
-
-            "price": 899,
-
-            "discountPercentage": 17.94,
-
-            "rating": 4.44,
-
-            "stock": 34,
-
-            "brand": "Apple",
-
-            "category": "smartphones",
-
-            "thumbnail": "products/2/thumbnail.jpg"
-
-        },
-
-        {
-
-            "id": 3,
-
-            "title": "Samsung Universe 9",
-
-            "description": "Samsung's new phone which goes beyond Galaxy",
-
-            "price": 1249,
-
-            "discountPercentage": 15.46,
-
-            "rating": 4.09,
-
-            "stock": 36,
-
-            "brand": "Samsung",
-
-            "category": "smartphones",
-
-            "thumbnail": "products/3/thumbnail.jpg"
-
-        },
-
-        {
-
-            "id": 4,
-
-            "title": "OPPOF19",
-
-            "description": "OPPO F19 is officially announced on April 2021.",
-
-            "price": 280,
-
-            "discountPercentage": 17.91,
-
-            "rating": 4.3,
-
-            "stock": 123,
-
-            "brand": "OPPO",
-
-            "category": "smartphones",
-
-            "thumbnail": "products/4/thumbnail.jpg"
-
-        },
-
-
-    ];
-
-          products.forEach(function(a,b){ 
-            var newdiv = document.createElement('div')
-            newdiv.className = "ff"
-            document.body.appendChild(newdiv) 
-
-            var newul = document.createElement("ul")
-
-            for (var key in a) {
-    // key is the property name, person[key] is the value
-    console.log("Key:", key, "| Value:", a[key]);
-
-     var newli = document.createElement("li")
-            newli.innerHTML =  key +  a[key]
-            newul.appendChild(newli) 
-            
-            newdiv.appendChild(newul)
-}
-
-          })
-
-
-             
-             var array = [10,20,3,40,5]
-
-
-           var f =   array.sort(function(a,b){
-                if(a>b)
-             {
-                return 1
-             }
-             else 
-             {
-                return -1
-             }
-             })
-           
-             console.log("f=",f)
-             console.log("array =",array)
-                 
-             var f = array.reduce(function(a,b){
-                console.log("a=",a,"b=",b)
-                a.push(b)
-                return a
-             },[])
-           
-             console.log("f=",f)
-             
-             //foreach 
-             // map
-             //filter
-             //reduce 
-             //sort
+     <body> 
+       <div id="d1" > </div>
  
-        
-            
-       
-             
- 
-  
-           
 
-                        
+
+
+        <script type="text/babel"> 
+      
+          var jsxh1 = <h1> HEKKO EDUP { 
+            
+        }</h1>  
+          ReactDOM.render(jsxh1,document.getElementById("d1")) 
+
+
+
+
+
+
         </script>
-    </body> 
+
+
+    </body>
 </html>

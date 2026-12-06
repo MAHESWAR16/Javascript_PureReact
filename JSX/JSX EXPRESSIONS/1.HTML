@@ -9,13 +9,25 @@
 
     <body> 
         <div id="d1"></div>
+        <ul id="d2">
+            
+        </ul>
 
         <script type="text/babel">
-            var a = 100 
-            var b = 500
-
-         var h1 = <h1>THIS IS JSX {a+b}</h1> 
-         ReactDOM.render(h1,document.getElementById("d1"))          
+            var a = "mahesh"
+            var b = "devarakonda"
+            var number = 14
+                  var array = ["suresh","akash","kiran","suresh","mahesh"] 
+           
+                var listitems = array.map(function(item){
+                    return <li>{item}</li>
+                })
+             
+                console.log(listitems)
+                ReactDOM.render(listitems,document.getElementById("d2"))
+                 
+         
+   
 
         </script>
     </body>

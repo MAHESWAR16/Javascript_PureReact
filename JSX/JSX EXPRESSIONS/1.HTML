@@ -1,33 +1,62 @@
 <html> 
     <head> 
 
-       <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
-    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+        <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+<script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+<script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
 
-        <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
+
+
     </head>
 
     <body> 
-        <div id="d1"></div>
-        <ul id="d2">
-            
-        </ul>
+        <div id="root"></div>
 
-        <script type="text/babel">
-            var a = "mahesh"
-            var b = "devarakonda"
-            var number = 14
-                  var array = ["suresh","akash","kiran","suresh","mahesh"] 
+        <script type="text/babel">  
+
+        // var array = ["mahesh","suresh","kiran","santosh"] 
+ 
+        // var jul = <ul>{ 
+
+        //     array.map(function(s){
+        //         return <li> {s} </li>
+        //     })
+        // }
+        //     </ul> 
+
+        //     console.log(jul)
+
+        // ReactDOM.render(jul,document.getElementById("root"))   
+
+            
+        // var images = ["https://sl.bing.net/gKldfGSmVeS","https://images.stockcake.com/public/b/7/1/b716ae0d-f422-43ac-9620-54d304beecd4/rural-village-path-stockcake.jpg","https://sl.bing.net/c5v6EplA04G"]
            
-                var listitems = array.map(function(item){
-                    return <li>{item}</li>
-                })
-             
-                console.log(listitems)
-                ReactDOM.render(listitems,document.getElementById("d2"))
-                 
-         
-   
+        // var a = 10 
+
+        // var b = 25  
+
+        // var x =  a+b
+  
+            
+        // //  var n = <h1>{x}</h1>
+        //  ReactDOM.render(n,document.getElementById("root"))
+        
+           
+
+        // var firstname = "MAHESWAR" 
+        // var lastname = 'DEVARAKONDA' 
+
+        // var jh1 = <h1>{firstname+" "+lastname}</h1>
+        // ReactDOM.render(jh1,document.getElementById("root"))
+
+            
+        // var x = +prompt("enter a number")
+
+        // var h1  = <h1> { x%2===0?"even":"odd"}  </h1>
+        // ReactDOM.render(h1,document.getElementById("root"))
+    
+ 
 
         </script>
     </body>

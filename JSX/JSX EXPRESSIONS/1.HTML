@@ -113,7 +113,162 @@
         // var b = 20 
         // var c = a+b 
         // var h1 = <h1>{a>b?"a is greatest ":" b is greatest"}</h1> 
-        // ReactDOM.render(h1,document.getElementById("root"))
-        </script>
+        // ReactDOM.render(h1,document.getElementById("root")) 
+
+
+        // var a = + prompt('enter a number to a') 
+        // var b = +prompt("enter a number to b") 
+        // var c = +prompt("enter a number to c ") 
+
+        // var h1  = <h1> {a>b ? ( a > c ? "a is greatest : " + a : " c is greatest " + c) : ( b > c ? " b  is greatest "+ b  : " c is greatest " + c) }   </h1>
+        // ReactDOM.render(h1, document.getElementById("root")) 
+
+            //  var array = [11,12,13,14,15]
+
+            //  var ul  = <ul >   {array.map(function(a){
+            //     return <li>{a}</li>
+            //  })}        </ul>
+
+                     
+            
+            //  ReactDOM.render(ul,document.getElementById("root")) 
+
+
+            // var array = [2,3,4,5,6] 
+
+            // var ul  = <ul> { 
+            //     array.map(function(a){
+            //         var result = a*a 
+            //         return <li> {result} </li>
+            //     })
+            // } </ul> 
+
+            // ReactDOM.render(ul,document.getElementById('root')) 
+
+            // var array = ["mahesh","suresh","kiran","sravan"]
+             
+            // var h1  = {array.map(function(a){
+            //     return <h1>{a}</h1>
+            // })}
+            // console.log("h1 =" , h1)
+            // ReactDOM.render(h1, document.getElementById("root"))
+
+             
+            // var array = [25,41,86,36,42] 
+              
+            // var sorted_array = array.sort(function(a,b){
+            //     if(a<b)
+            // {
+            //     return -1
+            // } 
+            // else 
+            // {
+            //     return 1
+            // }
+            // })
+              
+            // console.log(sorted_array)
+
+            // var list = <ul>       {
+            //     sorted_array.map(function(a){
+            //         return <li>{a}</li>
+            //     })
+            // } </ul> 
+            // ReactDOM.render(list,document.getElementById("root")) 
+
+
+    //     var array1  = [1,5,4,2,3,9,0]
+        
+    //     var array2 = [21,74,32,15,19,12] 
+
+    //     var res = [...array1,...array2] 
+
+       
+
+    //    var gen = <ul> {res.sort(function(a,b){
+    //     if(a<b)
+    //    {
+    //     return -1
+    //    }
+    //    else 
+    //    {
+    //     return 1
+    //    }
+    //    }).map(function(a){
+    //     return <li>{a}</li>
+    //    })}     </ul>
+            
+    //     ReactDOM.render(gen,document.getElementById("root")) 
+
+
+
+    // var strings = ["mahesh",'suresh',"kiran","asjok"] 
+
+    // var res = <ol> {strings.map(function(a,b){
+    //     return <li>{a} , {a.length}</li>
+    // })} </ol> 
+
+    // ReactDOM.render(res, document.getElementById("root"))
+
+    // var array  = ["mahesh",'suresh',"kiran","asjok"] 
+  
+    // var h1 = <h1> {array.filter(function(a,b){
+        
+        
+    
+    //     return a
+    
+
+    // }).map(function(a){
+    //     return <li>{a.slice(0,1)}</li>
+    // })} </h1>
+    // ReactDOM.render(h1,document.getElementById("root")) 
+
+//     var array  = ["mahesh",'suresh',"kiran","asjok"] 
+
+ 
+
+//   var f =<ul> { array.map(function(a,index){
+//     var make = a.split("").reverse().join("") 
+//     return <li>{make} </li>
+//   }).sort()}</ul>
+ 
+//   ReactDOM.render(f,document.getElementById("root")) 
+
+
+// var array  = [12,14,5,22,32,16] 
+
+// var result = <ul> {array.map(function(a){
+//         return  <li>{a%2 ===0 ? <i>{a}</i> : <b>{a}</b> }</li>
+// })} </ul>
+
+// ReactDOM.render(result,document.getElementById('root'))  
+ 
+// var array = [12,32,5,25,14,63]  
+
+// var result = <ul> { array.filter(function(a){
+
+//     if(a <25)
+// {
+//         return a
+// }
+    
+
+// }).map(function(a){
+//     return <li>{a}</li>
+// })}</ul>
+// ReactDOM.render(result,document.getElementById('root')) 
+
+
+
+var array = [12,32,5,25,14,63]   
+
+var f = array.reduce(function(a,b){
+    console.log("a=",a,"b=",b)
+    return a
+},0) 
+
+console.log("f=",f)
+ </script>
     </body>
 </html>

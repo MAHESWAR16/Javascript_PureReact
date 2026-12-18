@@ -342,33 +342,45 @@
 // ReactDOM.render(result,document.getElementById("root")) 
 
 
- var students = [
-    { name: "Mahesh", age: 22, course: "ECE" },
-    { name: "Suresh", age: 21, course: "CSE" },
+//  var students = [
+//     { name: "Mahesh", age: 22, course: "ECE" },
+//     { name: "Suresh", age: 21, course: "CSE" },
+//     { name: "Kiran", age: 23, course: "Mech" }
+// ]; 
+
+
+
+// var result = <div> { 
+
+//     students.map(function(a){
+//         console.log("a=",a) 
+//         return (
+//             <ul>
+//                 {
+//                     Object.keys(a).map(function(key,i){
+//                         return <li>  {key} : {a[key]} </li>
+//                     })
+//                 }             </ul>
+//         )
+
+//        })
+// }            </div>
+
+
+// ReactDOM.render(result,document.getElementById("root1"))
+
+
+var students = [
+   { name: "Mahesh", age: 22, course: "ECE" },
+   { name: "Suresh", age: 21, course: "CSE" },
     { name: "Kiran", age: 23, course: "Mech" }
-]; 
+ ]; 
+ 
+ var table = <h1></h1>
 
+ ReactDOM.render(table,document.getElementById("root"))
 
-
-var result = <div> { 
-
-    students.map(function(a){
-        console.log("a=",a) 
-        return (
-            <ul>
-                {
-                    Object.keys(a).map(function(key,i){
-                        return <li>  {key} : {a[key]} </li>
-                    })
-                }             </ul>
-        )
-
-       })
-}            </div>
-
-
-ReactDOM.render(result,document.getElementById("root1"))
-
+ 
  </script>
     </body>
 </html>

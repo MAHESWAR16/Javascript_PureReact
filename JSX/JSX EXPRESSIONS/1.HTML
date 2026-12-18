@@ -5,13 +5,26 @@
 <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
 <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
 
-
+    
+<style> 
+    #d1 
+    {
+        border:2px solid ; 
+        width: 50px;
+        height: 100px;
+    }
+</style>
 
 
     </head>
 
     <body> 
-        <div id="root"></div>
+        <div id="root"></div> 
+        <div id="root1"></div>
+
+
+
+       
 
         <script type="text/babel">  
 
@@ -261,14 +274,101 @@
 
 
 
-var array = [12,32,5,25,14,63]   
+// var array = [12,32,5,25,14,63]   
 
-var f = array.reduce(function(a,b){
-    console.log("a=",a,"b=",b)
-    return a
-},0) 
+// var result   = 0
 
-console.log("f=",f)
+// var f = array.reduce(function(a,b){
+//     console.log("a=",a,"b=",b)
+    
+  
+//     return a+b
+// },0) 
+
+// console.log("f=",f) 
+
+// var h1 = <h1>{f}</h1> 
+// ReactDOM.render(h1,document.getElementById("root"))  
+
+
+
+// var images = ["https://images.pexels.com/photos/6348018/pexels-photo-6348018.jpeg?cs=srgb&dl=pexels-quang-nguyen-vinh-222549-6348018.jpg&fm=jpg","https://tse2.mm.bing.net/th/id/OIP._jK1PBdChxzLEkriwjNqLAHaFj?r=0&rs=1&pid=ImgDetMain&o=7&rm=3","https://static.vecteezy.com/system/resources/thumbnails/071/388/663/small_2x/traditional-thatched-hut-nestled-amidst-lush-green-forest-showcasing-rustic-architecture-and-natural-surroundings-free-photo.jpg"] 
+
+ 
+// var gallery = <div>{images.map(function(a){
+//     return <img src = {a} width="200" />
+// }) 
+// }</div>
+//     ReactDOM.render(gallery,document.getElementById("root1"))
+
+
+//  var images = ["https://images.pexels.com/photos/6348018/pexels-photo-6348018.jpeg?cs=srgb&dl=pexels-quang-nguyen-vinh-222549-6348018.jpg&fm=jpg","https://tse2.mm.bing.net/th/id/OIP._jK1PBdChxzLEkriwjNqLAHaFj?r=0&rs=1&pid=ImgDetMain&o=7&rm=3","https://static.vecteezy.com/system/resources/thumbnails/071/388/663/small_2x/traditional-thatched-hut-nestled-amidst-lush-green-forest-showcasing-rustic-architecture-and-natural-surroundings-free-photo.jpg"]   
+
+
+//  var table = <tr> { 
+//     images.map(function(a){
+//         return <td>{<img src ={a} width="200px"/> } </td>
+//     })
+//  }   </tr>
+ 
+//  ReactDOM.render(table,document.getElementById("root1")) 
+
+
+// var images = ["https://images.pexels.com/photos/6348018/pexels-photo-6348018.jpeg?cs=srgb&dl=pexels-quang-nguyen-vinh-222549-6348018.jpg&fm=jpg","https://tse2.mm.bing.net/th/id/OIP._jK1PBdChxzLEkriwjNqLAHaFj?r=0&rs=1&pid=ImgDetMain&o=7&rm=3","https://static.vecteezy.com/system/resources/thumbnails/071/388/663/small_2x/traditional-thatched-hut-nestled-amidst-lush-green-forest-showcasing-rustic-architecture-and-natural-surroundings-free-photo.jpg"]   
+ 
+
+// var list = <ul> { images.map(function(a){
+
+//     return <li>{
+//         <img src = {a} width="100px" />
+//     }
+        
+//         </li>
+// }) } < /ul> 
+// ReactDOM.render(list,document.getElementById("root1")) 
+
+// var mobile_details = {
+//     name:"redmi note 8 pro", 
+//     storage:"127gb",
+//     color:"red",
+// } 
+ 
+// console.log(Object.keys(mobile_details)) 
+
+// var result =<ul> {Object.keys(mobile_details).map(function(key,index){
+//     return <li>{key.toUpperCase()} : {mobile_details[key].toUpperCase()} </li>
+// })} </ul>
+
+// ReactDOM.render(result,document.getElementById("root")) 
+
+
+ var students = [
+    { name: "Mahesh", age: 22, course: "ECE" },
+    { name: "Suresh", age: 21, course: "CSE" },
+    { name: "Kiran", age: 23, course: "Mech" }
+]; 
+
+
+
+var result = <div> { 
+
+    students.map(function(a){
+        console.log("a=",a) 
+        return (
+            <ul>
+                {
+                    Object.keys(a).map(function(key,i){
+                        return <li>  {key} : {a[key]} </li>
+                    })
+                }             </ul>
+        )
+
+       })
+}            </div>
+
+
+ReactDOM.render(result,document.getElementById("root1"))
+
  </script>
     </body>
 </html>

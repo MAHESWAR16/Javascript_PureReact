@@ -1,0 +1,48 @@
+<html> 
+    <head> 
+
+<script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+<script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+<script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
+    </head>
+    <body>  
+
+    <div id="d1"> 
+
+    </div>
+
+        <script type="text/babel">  
+
+        //    Display greatest of two variable values in JSX . 
+
+             
+            // var a = +prompt("give   number to a") 
+
+            // var b = +prompt("give number to b ") 
+            
+            // var result = <h1> greatest number is : {a>b?a:b}</h1> 
+
+            // ReactDOM.render(result,document.getElementById("d1")) 
+             
+            
+            // var a = +prompt("give   number to a")
+
+            // // var result = <h1>{ a!==0 ? ( a%2 === 0 ?"even": "odd"):("please enter number > 0") }</h1> 
+            // // ReactDOM.render(result,document.getElementById("d1")) 
+
+
+            // var result = <h1>  {a<0?( `negative value ,${a}`):(`positive value ,${a}`)}          </h1> 
+            // ReactDOM.render(result,document.getElementById("d1")) 
+
+
+
+            var a = +prompt("enter a number to a") 
+            var b = +prompt("enter a number to b ") 
+            var c = +prompt("enter a number to c") 
+
+            var result = <h1>{a>b?(a>c? `a is greatest ${a}`:`c is greatest ${c}`):(b > c ?` b is greatest ${b}`:` c is greatest ${c} ` )}</h1> 
+            ReactDOM.render(result,document.getElementById("d1"))
+        </script>
+    </body>
+</html>

@@ -7,12 +7,16 @@
 
     
 <style> 
-    #d1 
+    #root1
     {
-        border:2px solid ; 
-        width: 50px;
-        height: 100px;
+        border:2px solid red; 
+        width: 650px;
+        height: 550px; 
+        
+        
     }
+
+    
 </style>
 
 
@@ -370,17 +374,120 @@
 // ReactDOM.render(result,document.getElementById("root1"))
 
 
-var students = [
-   { name: "Mahesh", age: 22, course: "ECE" },
-   { name: "Suresh", age: 21, course: "CSE" },
-    { name: "Kiran", age: 23, course: "Mech" }
- ]; 
+// var students = [
+//    { name: "Mahesh", age: 22, course: "ECE" ,gender:"male" , image:"https://images.pexels.com/photos/6348018/pexels-photo-6348018.jpeg?cs=srgb&dl=pexels-quang-nguyen-vinh-222549-6348018.jpg&fm=jpg"},
+//    { name: "Suresh", age: 21, course: "CSE",gender:"male" },
+//     { name: "Kiran", age: 23, course: "Mech",gender:"male"}
+//  ]; 
  
- var table = <h1></h1>
+//  var table = <table border="1px solid" width="200px" height="20px"> 
+//             <thead> 
+//                 <th>Name</th>
+//                 <th>Age</th>
+//                 <th>Course</th>
+//                 <th>Gender </th>
+//                 <th>Image</th>
+//                 </thead>
+//             <tbody> 
+//                {
+//                 students.map(function(a,b){
 
- ReactDOM.render(table,document.getElementById("root"))
+//                     var keys = Object.keys(a) 
 
+//                     return <tr>{keys.map(function(key,index){
+//                         console.log('a=',a)
+                        
+//                         return <td>{key === "image " ? <img src={a[key]} width="80" /> : a[key]
+//                         } </td>
+
+//                     })}</tr>
+//                 })
+//                }
+
+//                 </tbody>
+
+//     </table>
+
+//  ReactDOM.render(table,document.getElementById("root"))
  
+
+// var students = [
+//     {
+//         name: "Mahesh",
+//         rollNo: 101,
+//         place: "Tenali",
+//         gender: "male",
+        
+//     },
+//     {
+//         name: "Suresh",
+//         rollNo: 102,
+//         place: "Chirala",
+//         gender: "male",
+    
+//     },
+//     {
+//         name: "Kiran",
+//         rollNo: 103,
+//         place: "Guntur",
+//         gender: "male",
+       
+//     },
+//     {
+//         name: "Divya",
+//         rollNo: 104,
+//         place: "Vijayawada",
+//         gender: "female",
+        
+//     }
+// ];
+ 
+// var result = <div style= {{border:"1px solid blue",margin:"10px",display:"inline-block"}}> 
+    
+// { 
+//   students.map(function(ele,b){
+//     var keys = Object.keys(ele)
+//     return <div style= {{border:"1px solid olive ",margin:"10px" , display:"inline-block" , }}>"hello"{
+        
+//         keys.map(function(a,b){
+//             console.log('a=',a)
+//             return <li>{a} : { ele[a] }</li>
+//         })
+
+
+//     }
+//         </div>
+//   })
+// }
+
+
+
+// </div>
+   
+
+
+// ReactDOM.render(result,document.getElementById("root1")) 
+
+// var images = ["https://images.pexels.com/photos/6348018/pexels-photo-6348018.jpeg?cs=srgb&dl=pexels-quang-nguyen-vinh-222549-6348018.jpg&fm=jpg","https://tse2.mm.bing.net/th/id/OIP._jK1PBdChxzLEkriwjNqLAHaFj?r=0&rs=1&pid=ImgDetMain&o=7&rm=3","https://static.vecteezy.com/system/resources/thumbnails/071/388/663/small_2x/traditional-thatched-hut-nestled-amidst-lush-green-forest-showcasing-rustic-architecture-and-natural-surroundings-free-photo.jpg"]   
+ 
+// var generate = <div>  hello { 
+//     images.map(function(a){
+
+//         return <img src ={a} style ={{width:"200px"}} />
+//     })
+// }  </div>
+// ReactDOM.render(generate,document.getElementById("root1"))
+     
+
+var names=["mahesh","suresh","kiran"] 
+
+var result1  =  <ul>     {
+    names.map(function(a){
+        console.log("a=",a)
+        return <li>{a}</li>
+    })
+}      </ul>
+ReactDOM.render(result1,document.getElementById("root1"))
  </script>
     </body>
 </html>

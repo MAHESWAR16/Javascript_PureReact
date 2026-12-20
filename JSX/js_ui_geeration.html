@@ -1,0 +1,57 @@
+<html> 
+    <head> 
+
+        <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+<script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+<script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
+    </head>
+    <body> 
+        <div id="d1"></div>
+
+
+        <script type="text/babel"> 
+ 
+              var string ="mahesh" 
+               
+         
+
+              var copy = [...string]
+
+              console.log("copy =",copy)
+
+              copy[0]="M"
+
+              console.log("copy",copy.join(""),"string",string)
+           copy = 555 
+
+           
+           
+
+            var array =["mahesh","suresh","kiran"] 
+
+            var result = <ul>  {array.map(function(a)
+            {
+                console.log(a.split(""))
+                return <li> {a.toUpperCase()} {a.length} {a.slice()}</li>
+            }
+
+            
+            )
+
+
+
+            }        </ul>
+            ReactDOM.render(result,document.getElementById("d1"))
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            </script>
+    </body>
+</html>

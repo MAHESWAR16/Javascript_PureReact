@@ -12,45 +12,108 @@
 
         <script type="text/babel"> 
  
-              var string ="mahesh" 
+        //     var strings = ["mahesh","kiran","suresh","akash"] 
+              
+        //     strings.sort(function(a,b){
+        //         if(a<b)
+        //     {
+        //         return 1
+        //     } 
+        //     else 
+        //     {
+        //         return -1 
+        //     }
+        //     })
+        //   var result = <ul>
+        //     { strings.map(function(a,b)
+        //         {
+        //          return <li>{a}</li>
+        //          })
+        // }  </ul>
+        //  ReactDOM.render(result,document.getElementById("d1"))
+
+            
+        // var array = ["mahesh",[1,2,3],"kiran",["suresh","jackie"]] 
+        
+        //      array = array.flat()
+        // var result = <ul>{array.map(function(a,b){
+        //     return <li>{a}</li>
+        // })}</ul>
+        // ReactDOM.render(result,document.getElementById("d1"))
+
+          var images = [
+    "https://picsum.photos/id/1011/200/200",
+    "https://picsum.photos/id/1015/200/200",
+    "https://picsum.photos/id/1018/200/200",
+    "https://picsum.photos/id/1025/200/200"
+];          
+
+
+// var result = <ul>    {images.map(function(a,b){
+//     return <li> <img src = {a}    />           </li>
+// })}         </ul>
+// ReactDOM.render(result,document.getElementById("d1"))
                
-         
-
-              var copy = [...string]
-
-              console.log("copy =",copy)
-
-              copy[0]="M"
-
-              console.log("copy",copy.join(""),"string",string)
-           copy = 555 
-
-           
            
 
-            var array =["mahesh","suresh","kiran"] 
+// var result = <table border="2px solid" width="600px">   
+//     <tr>  {images.map(function(a,b){
+//         return <td> {<img src={a}/>}</td>
+//     })}        </tr> 
+    
+    
+    
+//     </table>
+            
+//             ReactDOM.render(result,document.getElementById("d1"))
+            
+            
+            var students = [
+    {
+        name: "Mahesh",
+        rollNo: 101,
+        age: 22,
+        course: "ECE",
+        place: "Tenali",
+        gender: "male",
+        
+    },
+    {
+        name: "Suresh",
+        rollNo: 102,
+        age: 21,
+        course: "CSE",
+        place: "Chirala",
+        gender: "male",
+    
+    },
+    {
+        name: "Kiran",
+        rollNo: 103,
+        age: 23,
+        course: "Mech",
+        place: "Guntur",
+        gender: "male",
+    
+    },
+    {
+        name: "Divya",
+        rollNo: 104,
+        age: 22,
+        course: "IT",
+        place: "Vijayawada",
+        gender: "female",
+    }
+];
+             
 
-            var result = <ul>  {array.map(function(a)
-            {
-                console.log(a.split(""))
-                return <li> {a.toUpperCase()} {a.length} {a.slice()}</li>
-            }
+var result = <ul>  {students.map(function(a,b){ 
 
-            
-            )
+    console.log(a.split(""))
+    return <li>   {a.name}    </li>
+})}           </ul> 
 
-
-
-            }        </ul>
-            ReactDOM.render(result,document.getElementById("d1"))
-            
-            
-            
-            
-            
-            
-            
-            
+ReactDOM.render(result,document.getElementById("d1"))
             
             </script>
     </body>

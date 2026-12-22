@@ -8,6 +8,7 @@
     </head>
     <body> 
         <div id="d1"></div>
+        <div id="d2"></div>
 
 
         <script type="text/babel"> 
@@ -105,16 +106,57 @@
         gender: "female",
     }
 ];
-             
+        
+var button = <button >   sort      </button> 
+ReactDOM.render(button,document.getElementById("d2"))
 
-var result = <ul>  {students.map(function(a,b){ 
+var table = <table border="2ps solid"> 
+              <tr>  
+                <td>Name </td> 
+                <td>Roll no </td> 
+                <td>Age </td> 
+                <td>Course </td> 
+                <td>Place </td> 
+                <td>Gender</td>
+                </tr> 
+                { 
+                    students.map(function(a){
+                        return <tr> 
+                            
+                            
+                              
+                           <td>{a.name}</td> 
+                           <td>{a.rollNo}</td> 
+                           <td>{a.age}</td>
+                           <td>{a.course}</td>
 
-    console.log(a.split(""))
-    return <li>   {a.name}    </li>
-})}           </ul> 
+                           <td>{a.place}</td> 
+                           <td>{a.gender}</td>
 
-ReactDOM.render(result,document.getElementById("d1"))
-            
+         
+                            </tr>
+                    })
+                }
+                 
+                  </table> 
+                  ReactDOM.render(table,document.getElementById("d1"))
+
+// var li = <ul>{
+//     students.map(function(a, index) {
+//         return (
+//             <li key={index}>
+//                <div>Name : {a.name} </div> 
+//                <div> Roll :{a.rollNo} </div> 
+//                <div> age :{a.age}</div>
+//                <div>course:{a.course}</div> 
+//                <div>Place :{a.place} </div> 
+//                <div>Gender :{a.gender} </div>
+//             </li>
+//         );
+//     })
+// }</ul>;
+
+// ReactDOM.render(li, document.getElementById("d1"))     
             </script>
     </body>
 </html>

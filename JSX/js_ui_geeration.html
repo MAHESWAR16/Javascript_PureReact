@@ -3,12 +3,27 @@
 
         <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
 <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
-<script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+<script src="https://unpkg.com/@babel/standalone/babel.min.js"></script> 
+
+<style> 
+ 
+ #d1 
+ {
+    border:2px solid green ;  
+    padding:10px
+ }
+
+</style>
 
     </head>
     <body> 
         <div id="d1"></div>
-        <div id="d2"></div>
+        <div id="d2"></div>  
+
+
+      
+
+    
 
 
         <script type="text/babel"> 
@@ -69,94 +84,180 @@
 //             ReactDOM.render(result,document.getElementById("d1"))
             
             
-            var students = [
-    {
-        name: "Mahesh",
-        rollNo: 101,
-        age: 22,
-        course: "ECE",
-        place: "Tenali",
-        gender: "male",
+//             var students = [
+//     {
+//         name: "Mahesh",
+//         rollNo: 101,
+//         age: 22,
+//         course: "ECE",
+//         place: "Tenali",
+//         gender: "male",
         
-    },
-    {
-        name: "Suresh",
-        rollNo: 102,
-        age: 21,
-        course: "CSE",
-        place: "Chirala",
-        gender: "male",
+//     },
+//     {
+//         name: "Suresh",
+//         rollNo: 102,
+//         age: 21,
+//         course: "CSE",
+//         place: "Chirala",
+//         gender: "male",
     
-    },
-    {
-        name: "Kiran",
-        rollNo: 103,
-        age: 23,
-        course: "Mech",
-        place: "Guntur",
-        gender: "male",
+//     },
+//     {
+//         name: "Kiran",
+//         rollNo: 103,
+//         age: 23,
+//         course: "Mech",
+//         place: "Guntur",
+//         gender: "male",
     
+//     },
+//     {
+//         name: "Divya",
+//         rollNo: 104,
+//         age: 22,
+//         course: "IT",
+//         place: "Vijayawada",
+//         gender: "female",
+//     }
+// ]; 
+
+// function render() 
+// {
+
+// var table = <table border="2px solid">  
+//                 <tr> 
+//                     <th>Name </th>
+//                     <th>Roll No </th> 
+//                     <th>Age </th> 
+//                     <th>course </th> 
+//                     <th>place</th> 
+//                     <th>gender </th> 
+//                     <th>Operations</th>
+
+//                     </tr>
+                
+//                     <tbody> 
+//                    {students.map(
+                    
+//                     function(a){
+//                          return (<tr> 
+                            
+//                             <td>{a.name}</td> 
+//                             <td>{a.rollNo}</td> 
+//                             <td>{a.age}</td> 
+//                             <td>{a.course}</td> 
+//                             <td>{a.place}</td> 
+//                             <td>{a.gender}</td>
+//                             <td> <button onClick ={function(){
+//                                 console.log("a",a)
+//                                 students.splice(a,1) 
+//                                 render()
+//                             }}> Delete </button> </td>
+                            
+//                             </tr>   )             
+//                     }
+//                 ) 
+                    
+//                     }  
+
+                  
+                   
+//                     </tbody>
+    
+//                    </table> 
+
+// ReactDOM.render(table,document.getElementById("d2"))
+
+//                 }
+
+// render()
+ 
+// var sortButton = (<button onClick = { 
+//     function(){
+//     students.sort(function(a,b){
+//         if(a.name < b.name) 
+//     {
+//         return -1
+//     } 
+//     else 
+//     {
+//         return 1
+//     } 
+//       return 0 
+//     })
+//     render()
+// }}>  SORT       </button>)
+ 
+
+
+// ReactDOM.render(sortButton,document.getElementById("d1"))
+
+// console.log(" button =", sortButton)
+
+                
+
+// var urls = [
+//     "https://picsum.photos/id/1011/200/200",
+//     "https://picsum.photos/id/1015/200/200",
+//     "https://picsum.photos/id/1018/200/200"
+// ];
+
+  
+// var images = <div style ={{ border:"2px solid red" , margin:"5px" , padding:"5px"}}>  {urls.map(function(a,b){
+//     return <img src ={a} />
+// })}     </div>
+// ReactDOM.render(images,document.getElementById("d1"))
+
+
+var galleries = [
+    {
+        title: "Nature",
+        images: [
+            "https://picsum.photos/id/1015/150/150",
+            "https://picsum.photos/id/1018/150/150"
+        ]
     },
     {
-        name: "Divya",
-        rollNo: 104,
-        age: 22,
-        course: "IT",
-        place: "Vijayawada",
-        gender: "female",
+        title: "Animals",
+        images: [
+            "https://picsum.photos/id/1025/150/150",
+            "https://picsum.photos/id/237/150/150"
+        ]
     }
 ];
+
+var result = <div style = {{border:"1px  solid",padding:"10px"}}>       
+    
+   { galleries.map(function(g,i){
+             
+    return (<div style={{border:"1px solid", padding:"10px"}}>   
         
-var button = <button >   sort      </button> 
-ReactDOM.render(button,document.getElementById("d2"))
+        <h4> {g.title} </h4> 
 
-var table = <table border="2ps solid"> 
-              <tr>  
-                <td>Name </td> 
-                <td>Roll no </td> 
-                <td>Age </td> 
-                <td>Course </td> 
-                <td>Place </td> 
-                <td>Gender</td>
-                </tr> 
-                { 
-                    students.map(function(a){
-                        return <tr> 
-                            
-                            
-                              
-                           <td>{a.name}</td> 
-                           <td>{a.rollNo}</td> 
-                           <td>{a.age}</td>
-                           <td>{a.course}</td>
+        
+        { 
+            g.images.map(function(a){
+                return <img src={a} />
+            })
+        }
+ 
+        
+        
+        
+        </div>)
+    })
+   }
+    
+    </div>
 
-                           <td>{a.place}</td> 
-                           <td>{a.gender}</td>
+ReactDOM.render(result, document.getElementById("d1"));
 
-         
-                            </tr>
-                    })
-                }
-                 
-                  </table> 
-                  ReactDOM.render(table,document.getElementById("d1"))
 
-// var li = <ul>{
-//     students.map(function(a, index) {
-//         return (
-//             <li key={index}>
-//                <div>Name : {a.name} </div> 
-//                <div> Roll :{a.rollNo} </div> 
-//                <div> age :{a.age}</div>
-//                <div>course:{a.course}</div> 
-//                <div>Place :{a.place} </div> 
-//                <div>Gender :{a.gender} </div>
-//             </li>
-//         );
-//     })
-// }</ul>;
 
-// ReactDOM.render(li, document.getElementById("d1"))     
+
+
+
             </script>
     </body>
 </html>

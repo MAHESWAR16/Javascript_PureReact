@@ -1,0 +1,44 @@
+<html> 
+    <head>
+        
+        
+    <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
+
+    </head> 
+
+    <body> 
+        <div id="s1"> </div>
+
+
+        <script type="text/babel">  
+          
+
+          var name =   prompt("enter  name") 
+          console.log(name)
+         
+
+          var number = prompt("enter  roll number")
+           console.log(number)
+
+         var result = <div> { 
+
+            (name && isNaN(name) && isNaN(number)) ? ( 
+            <div> 
+         <h1>  Name : {name}       </h1>
+          <h2> Number : {number}  </h2>
+         
+         </div>   ) : ("please enter details properly")
+
+
+         }
+         
+                    </div>
+           ReactDOM.render(result,document.getElementById("s1"))
+
+
+        </script>
+    </body>
+</html>

@@ -16,31 +16,18 @@
 
         <script type="text/babel"> 
         
-       var array = ["cat","tiger","elephant","donkey","rabbit"] 
+       var array = [15,21,45,32,12] 
        
        var result = <div>  
         <ul> 
             {
-                array.map((a)=>{
-                    return <li>{a}</li>
-                })
+               array.map((a)=>{
+                return <li>{a%2===0?(<i>{a}</i>):(<b>{a}</b>)}</li>
+               })
             }   
             </ul> 
-
-            <ol> 
-
-
-                {
-                    array.map((a)=>{
-                        return <li>{a}</li>
-                    })
-                }
-               
-                </ol> 
-
-                
-        
         </div>
+
      ReactDOM.render(result,document.getElementById("d1"))
       
 

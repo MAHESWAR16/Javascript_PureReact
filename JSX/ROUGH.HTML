@@ -16,20 +16,75 @@
 
         <script type="text/babel"> 
         
-       var array = [15,21,45,32,12] 
-       
-       var result = <div>  
-        <ul> 
-            {
-               array.map((a)=>{
-                return <li>{a%2===0?(<i>{a}</i>):(<b>{a}</b>)}</li>
-               })
-            }   
-            </ul> 
-        </div>
+          var students = [
+    {
+        name: "Mahesh",
+        rollNo: 101,
+        age: 22,
+        course: "ECE",
+        place: "Tenali",
+        gender: "male"
+    },
+    {
+        name: "Suresh",
+        rollNo: 102,
+        age: 21,
+        course: "CSE",
+        place: "Chirala",
+        gender: "male"
+    },
+    {
+        name: "Divya",
+        rollNo: 103,
+        age: 22,
+        course: "IT",
+        place: "Vijayawada",
+        gender: "female"
+    },
+    {
+        name: "Priya",
+        rollNo: 104,
+        age: 21,
+        course: "ECE",
+        place: "Guntur",
+        gender: "female"
+    
+    }
+];  
+var male_img = "https://randomuser.me/api/portraits/men/45.jpg" 
+var female_img = "https://randomuser.me/api/portraits/women/65.jpg"
 
-     ReactDOM.render(result,document.getElementById("d1"))
-      
+var display = <table border="2px">  
+       <thead>  
+        <tr> 
+            <th>NAME</th> 
+            <th>ROLL NO </th> 
+            <th>AGE</th> 
+            <th>COURSE</th> 
+            <th>PLACE</th> 
+            <th>GENDER</th> 
+            <th>IMAGE</th>
+            </tr>
+        </thead> 
+        <tbody> {
+            students.map(function(obj,ind){
+                return <tr>    
+                    <td> {obj.name}</td> 
+                    <td>{obj.rollNo}</td>
+                    <td> {obj.age}</td> 
+                    <td>{obj.course}</td>
+                    <td> {obj.place}</td> 
+                    <td>{obj.gender}</td>
+                    <td>{obj.gender === "male"?<img src = {male_img} /> : <img src ={female_img} /> }</td>
+                    
+                    </tr>
+            })
+        }
+
+            </tbody>
+
+    </table>      
+    ReactDOM.render(display,document.getElementById("d1"))   
 
 
         </script>
